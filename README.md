@@ -21,5 +21,4 @@ BOM:
 | 3 | 17-21SUYC | LED1 | LED0805-F | 1 | KT-0805黄 | KENTO | LCSC | C2296 | 0.013 | None | None | None | None | None |
 | 4 | 47Ω | R1 | R0603 | 1 | 0603WAF2 | UNI-ROYAL | LCSC | C23182 | 0.002 | None | None | None | None | None |
 | 5 | NT3H2111 | U1 | XQFN-8_L? | 1 | NT3H2111 | NXP | LCSC | C710403 | 0.559 | None | None | None | None | None |
-Final price | None | None | None | None | None | None | None | None| 0.582 | None | None | None | None | None |
-
+FINAL PRICE: 0.582
